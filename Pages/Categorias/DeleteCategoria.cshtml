@@ -1,0 +1,16 @@
+﻿@page
+@model ListaDeSuper.Pages.Categorias.DeleteCategoriasModel
+@{
+}
+<form method="post">
+    <h4>¿Estás seguro que querés eliminar esta categoria?</h4>
+
+    <div>
+        <strong>Nombre:</strong> @Model.Categoria.CategoriaNombre
+    </div>
+
+    <br />
+
+    <button type="submit" class="btn btn-danger">Eliminar</button>
+    <a asp-page="IndexCategoria" class="btn btn-secondary">Cancelar</a>
+</form>

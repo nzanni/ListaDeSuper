@@ -1,0 +1,30 @@
+﻿@page
+@model ListaDeSuper.Pages.Productos.EditProductoModel
+@{
+}
+<form method="post">
+    <input type="hidden" asp-for="Producto.Id" />
+
+    <div class="form-group">
+        <label asp-for="Producto.MarcaNombre"></label>
+        <input asp-for="Producto.MarcaNombre" class="form-control" />
+        <span asp-validation-for="Producto.MarcaNombre" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Producto.Tipo"></label>
+        <input asp-for="Producto.Tipo" class="form-control" />
+        <span asp-validation-for="Producto.Tipo" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Producto.Precio"></label>
+        <input asp-for="Producto.Precio" class="form-control" />
+        <span asp-validation-for="Producto.Precio" class="text-danger"></span>
+    </div>
+    <div class="form-group">
+        <label asp-for="Producto.Cantidad"></label>
+        <input asp-for="Producto.Cantidad" class="form-control" />
+        <span asp-validation-for="Producto.Cantidad" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar cambios</button>
+</form>

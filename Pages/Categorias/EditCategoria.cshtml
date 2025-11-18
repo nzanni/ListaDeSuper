@@ -1,0 +1,15 @@
+﻿@page
+@model ListaDeSuper.Pages.Categorias.EditCategoriasModel
+@{
+}
+<form method="post">
+    <input type="hidden" asp-for="Categoria.Id" />
+
+    <div class="form-group">
+        <label asp-for="Categoria.CategoriaNombre"></label>
+        <input asp-for="Categoria.CategoriaNombre" class="form-control" />
+        <span asp-validation-for="Categoria.CategoriaNombre" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Guardar cambios</button>
+</form>

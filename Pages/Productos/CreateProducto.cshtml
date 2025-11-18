@@ -1,0 +1,29 @@
+﻿@page
+@model ListaDeSuper.Pages.Productos.CreateProductosModel
+@{
+}
+
+<form method="post">
+
+    <div class="form-group">
+        <label asp-for="Producto.MarcaNombre"></label>
+        <input asp-for="Producto.MarcaNombre" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Producto.Tipo"></label>
+        <input asp-for="Producto.Tipo" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label asp-for="Producto.Precio"></label>
+        <input asp-for="Producto.Precio" class="form-control" />
+    </div>
+    <div class="form-group">
+        <label asp-for="Producto.Cantidad"></label>
+        <input asp-for="Producto.Cantidad" class="form-control" />
+    </div>
+
+
+    <button type="submit" class="btn btn-primary">Guardar</button>
+</form>

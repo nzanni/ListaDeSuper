@@ -1,0 +1,36 @@
+﻿@page
+@model ListaDeSuper.Pages.Categorias.IndexCategoriaModel
+@{
+  
+}
+ <a asp-page="CreateCategoria" class="btn btn-success mb-3">Agregar categoria</a>
+@if (Model.Categoria.Count == 0)
+    {
+        <p class="text-muted">No hay categorias cargadas </p>
+    }
+    else { 
+<h2>Listado de Categorias</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var categoria in Model.Categoria)
+        {
+            <tr>
+                <td>@categoria.Id</td>
+                <td>@categoria.CategoriaNombre</td>
+            </tr>
+            <td>
+                <a asp-page="EditCategoria" asp-route-id="@categoria.Id" class="btn btn-warning btn-sm">Editar</a>
+                <a asp-page="DeleteCategoria" asp-route-id="@categoria.Id" class="btn btn-danger btn-sm">Eliminar</a>
+            </td>
+        }
+    </tbody>
+</table>
+}
